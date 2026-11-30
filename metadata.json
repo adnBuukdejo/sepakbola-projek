@@ -1,0 +1,6 @@
+{
+  "name": "BolaDunia",
+  "description": "Panduan simpel dan lengkap tentang liga top, klub raksasa, pemain bintang, dan turnamen sepak bola internasional untuk remaja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
